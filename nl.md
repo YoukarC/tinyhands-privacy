@@ -6,7 +6,7 @@ title: Privacybeleid - Tiny Hands
 
 # Privacybeleid van Tiny Hands
 
-**Ingangsdatum: 17 september 2026**
+**Ingangsdatum: 28 november 2026**
 **Uitgever: Youkar**, zelfstandig ontwikkelaar. Contact: YoukarC@hotmail.com
 
 > Deze tekst beschrijft naar waarheid wat de app doet. Dit is geen juridisch
@@ -15,22 +15,26 @@ title: Privacybeleid - Tiny Hands
 ## In één zin
 
 Tiny Hands is een concentratietimer die werkt zonder account en zonder
-internetverbinding: de app heeft technisch gezien geen toestemming om
-verbinding te maken met het netwerk, en kan dus niets ergens naartoe sturen.
-Alles wat u erin doet, blijft op uw telefoon.
+internetverbinding. Het spel stuurt niets door: alles wat u erin doet, blijft
+op uw telefoon. De verbinding dient enkel voor één optionele aankoop en voor
+het herstellen ervan, allebei via Google Play.
 
 ## Wat op uw toestel blijft
 
-Tijdens een concentratiesessie (15, 25, 45 of 60 minuten) maakt een
-pottenbakkerskat of een bakkerskikker een uniek stuk; zodra de sessie
-afgelopen is, komt dat stuk in uw verzameling terecht.
+Tijdens een concentratiesessie (15, 25, 45 of 60 minuten) maakt een van de
+vier ambachtslieden (de pottenbakkerskat, de bakkerskikker, de
+uurwerkmakervos, de naaistermuis) een uniek stuk, in een van de 35
+geschilderde werelden; zodra de sessie afgelopen is, komt dat stuk in uw
+verzameling terecht.
 
 Alleen het volgende wordt lokaal opgeslagen, in een databank op uw toestel:
 
 - uw instellingen (gekozen wereld/thema, muziek, verminderde animaties,
   optie om het scherm aan te houden);
 - uw sessies (de vrij ingevoerde naam van de activiteit, duur, data, status);
-- de creaties in uw verzameling (de recepten van de gemaakte stukken).
+- de creaties in uw verzameling (de recepten van de gemaakte stukken);
+- uw werelden (die u koos onder de gratis) en de vermelding "aankoop
+  gedaan", als u iets kocht.
 
 Niets hiervan verlaat ooit uw toestel. Tiny Hands verwijderen, of de
 gegevens van de app wissen in de Android-instellingen, verwijdert deze
@@ -38,17 +42,29 @@ informatie definitief.
 
 ## Wat uw toestel verlaat
 
-Niets. Het installatiepakket van Tiny Hands bevat geen internettoestemming:
-de app heeft technisch gezien geen enkele manier om gegevens over een
-netwerk te versturen, van welke aard ook. Er zit geen netwerkcode in de app.
+Niets van het spel zelf: het heeft geen server, bevat geen tracking- of
+analysetool en stuurt noch uw sessies, noch uw stukken, noch uw instellingen
+door.
+
+Eén uitzondering, als u ze gebruikt: de aankoop die hieronder staat. Die
+wordt afgehandeld door Google Play, niet door Tiny Hands.
 
 ## Reclame
 
 Geen reclame.
 
-## Aankopen in de app
+## Aankoop in de app
 
-Geen aankopen in de app.
+Tiny Hands is gratis. Eén standaardwereld ("Diorama miniature") is voor
+iedereen, en vier andere werelden zijn gratis, naar keuze. Eén enkele
+aankoop, zonder abonnement, opent alle andere werelden.
+
+Die aankoop wordt afgehandeld door **Google Play**, volgens zijn eigen
+privacybeleid: Google ontvangt uw betaling en bewaart uw aankoopgeschiedenis.
+Tiny Hands ziet noch uw betaalmiddel, noch uw identiteit; het weet alleen dat
+de aankoop gebeurd is en noteert dat op uw toestel. De internetverbinding
+dient daar alleen voor: kopen, of uw aankoop herstellen (bijvoorbeeld op een
+nieuwe telefoon). De rest van de tijd werkt het spel zonder verbinding.
 
 ## Machtigingen, en waarom
 
@@ -61,9 +77,12 @@ Geen aankopen in de app.
   opnieuw in te plannen als uw telefoon herstart terwijl een sessie loopt.
   Zonder deze machtiging zou die melding verloren gaan bij een herstart.
 - **Trillen** — de tactiele feedback van meldingen.
+- **Internet** en **Google Play-facturering** (`BILLING`) — beide worden
+  toegevoegd door de factureringsbibliotheek van Google Play, gebruikt voor
+  de eenmalige aankoop. Het spel zelf gebruikt ze niet om uw gegevens door te
+  sturen.
 - **Netwerkstatus** — deze machtiging wordt automatisch toegevoegd door een
-  technische bibliotheek die in de app gebruikt wordt; ze is onbruikbaar
-  zonder internettoegang, die de app niet aanvraagt. Tiny Hands leest nooit
+  technische bibliotheek die in de app gebruikt wordt. Tiny Hands leest nooit
   uw netwerkstatus.
 - **Scherm aan houden** — alleen als u de optie "Scherm aan houden"
   inschakelt in de instellingen, en alleen terwijl een sessie op de
@@ -74,11 +93,14 @@ microfoon, fotobibliotheek, of enige reclame-identificatie.
 
 ## Wat de app niet doet
 
-Er is **geen account** nodig. Er is **geen reclame**, **geen aankopen in de
-app**, **geen analyse- of meetinstrument**, en **geen crashrapportage**. Er
-wordt niets verkocht, verhuurd, gedeeld of doorgegeven aan wie dan ook — niet
-als belofte, maar omdat er technisch geen manier is om dat te doen: de app
-kan geen verbinding maken met het internet.
+Er is **geen account** nodig. Er is **geen reclame**, **geen abonnement**,
+**geen analyse- of meetinstrument**, en **geen crashrapportage**. Er wordt
+niets verkocht, verhuurd of gedeeld: het spel heeft geen server waar het iets
+naartoe zou kunnen sturen.
+
+Het spel toont het e-mailadres van de ontwikkelaar en een link naar zijn
+pagina in de winkel, om te schrijven of een beoordeling te geven. Ze openen
+uw mail-app of Google Play; Tiny Hands verzamelt daarbij geen gegevens.
 
 ## Uw back-ups
 
@@ -136,7 +158,9 @@ niet. U kunt ons uiteraard nog steeds een vraag stellen per e-mail.
 ## Wijzigingen
 
 Als dit beleid verandert, wordt de datum bovenaan de pagina bijgewerkt.
-Omdat de app u niet kan bereiken, is dit de plek om te controleren.
+Omdat de app u niet kan bereiken, is dit de plek om te controleren. Laatste
+wijziging: de eenmalige aankoop en de machtigingen Internet en Facturering
+(28 november 2026).
 
 ## Contact
 

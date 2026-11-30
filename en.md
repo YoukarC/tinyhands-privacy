@@ -6,7 +6,7 @@ title: Privacy Policy - Tiny Hands
 
 # Privacy Policy for Tiny Hands
 
-**Effective date: September 17, 2026**
+**Effective date: November 28, 2026**
 **Publisher: Youkar**, independent developer. Contact: YoukarC@hotmail.com
 
 > This text accurately describes what the app does. It is not legal advice.
@@ -14,15 +14,16 @@ title: Privacy Policy - Tiny Hands
 ## In one sentence
 
 Tiny Hands is a focus timer that works without an account and without an
-internet connection: the app technically does not have permission to
-connect to the network, so it cannot send anything anywhere. Everything you
-do in it stays on your phone.
+internet connection. The game sends nothing: everything you do in it stays
+on your phone. The connection is only used for one optional purchase and
+for restoring it, both handled by Google Play.
 
 ## What stays on your device
 
-During a focus session (15, 25, 45, or 60 minutes), a potter cat or a baker
-frog crafts a unique piece; once the session ends, that piece joins your
-collection.
+During a focus session (15, 25, 45, or 60 minutes), one of four artisans
+(the potter cat, the baker frog, the clockmaker fox, the seamstress mouse)
+crafts a unique piece, in one of 35 painted worlds; once the session ends,
+that piece joins your collection.
 
 Only the following is saved, locally, in a database on your device:
 
@@ -30,24 +31,38 @@ Only the following is saved, locally, in a database on your device:
   option);
 - your sessions (the activity name you freely type in, duration, dates,
   status);
-- the pieces in your collection (the recipes of the crafted items).
+- the pieces in your collection (the recipes of the crafted items);
+- your worlds (the ones you picked among the free ones) and a "purchase
+  made" note, if you bought.
 
 None of this ever leaves your device. Uninstalling Tiny Hands, or clearing
 the app's data in Android settings, permanently deletes this information.
 
 ## What leaves your device
 
-Nothing. Tiny Hands' installation package does not include the Internet
-permission: the app has no technical way of sending any data over a network,
-of any kind. There is no network code in the app whatsoever.
+Nothing from the game itself: it has no server, contains no tracking or
+analytics tool, and sends neither your sessions, nor your pieces, nor your
+settings.
+
+One exception, if you use it: the purchase described below. It is handled by
+Google Play, not by Tiny Hands.
 
 ## Advertising
 
 No advertising.
 
-## In-app purchases
+## In-app purchase
 
-No in-app purchases.
+Tiny Hands is free. One standard world ("Diorama miniature") belongs to
+everyone, and four more worlds are free, of your choosing. A single
+purchase, with no subscription, opens all the other worlds.
+
+That purchase is handled by **Google Play**, under its own privacy policy:
+Google receives your payment and keeps your purchase history. Tiny Hands
+sees neither your payment method nor your identity; it only learns that the
+purchase happened, and notes it on your device. The internet connection is
+used for that alone: buying, or restoring your purchase (on a new phone, for
+example). The rest of the time, the game works offline.
 
 ## Permissions, and why
 
@@ -59,9 +74,11 @@ No in-app purchases.
   phone restarts while a session is running. Without this, that notification
   would be lost on restart.
 - **Vibrate** — the tactile feedback of notifications.
+- **Internet** and **Google Play Billing** (`BILLING`) — both are added by
+  Google Play's billing library, used for the one-time purchase. The game
+  itself does not use them to send your data.
 - **Network state** — this permission is added automatically by a technical
-  library used in the app; it is unusable without Internet access, which the
-  app does not request. Tiny Hands never reads your network status.
+  library used in the app. Tiny Hands never reads your network status.
 - **Keep screen on** — only if you enable the "Keep screen on" option in
   settings, and only while a session is shown in the foreground.
 
@@ -71,10 +88,13 @@ microphone, photo library, or any advertising identifier.
 ## What the app does not do
 
 There is **no account** to create. There is **no advertising**, **no
-in-app purchases**, **no analytics or audience-measurement tool**, and **no
-crash-reporting tool**. Nothing is sold, rented, shared, or transmitted to
-anyone — not as a promise, but because there is technically no way to do so:
-the app cannot connect to the Internet.
+subscription**, **no analytics or audience-measurement tool**, and **no
+crash-reporting tool**. Nothing is sold, rented, or shared: the game has no
+server to send anything to.
+
+The game shows the developer's email address and a link to its store page,
+to write or leave a review. Opening them launches your mail app or Google
+Play; Tiny Hands collects no data that way.
 
 ## Your backups
 
@@ -128,7 +148,9 @@ welcome to write to us with any question.
 ## Changes
 
 If this policy changes, the date at the top of the page will be updated.
-Since the app cannot reach you, this is the place to check.
+Since the app cannot reach you, this is the place to check. Latest change:
+the one-time purchase and the Internet and Billing permissions (November 28,
+2026).
 
 ## Contact
 

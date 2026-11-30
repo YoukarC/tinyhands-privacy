@@ -6,7 +6,7 @@ title: Politique de confidentialité - Tiny Hands
 
 # Politique de confidentialité de Tiny Hands
 
-**Date d'effet : 17 septembre 2026**
+**Date d'effet : 28 novembre 2026**
 **Éditeur : Youkar**, développeur indépendant. Contact : YoukarC@hotmail.com
 
 > Ce texte décrit fidèlement ce que fait l'application. Ce n'est pas un avis
@@ -15,15 +15,17 @@ title: Politique de confidentialité - Tiny Hands
 ## En une phrase
 
 Tiny Hands est un minuteur de concentration qui fonctionne sans compte et
-sans connexion Internet : l'application n'a techniquement pas la permission
-de se connecter au réseau, elle ne peut donc rien envoyer nulle part. Tout ce
-que vous y faites reste sur votre téléphone.
+sans connexion Internet. Le jeu n'envoie rien : tout ce que vous y faites
+reste sur votre téléphone. La connexion ne sert qu'à un seul achat facultatif
+et à sa restauration, qui passent par Google Play.
 
 ## Ce qui reste sur votre appareil
 
-Pendant une séance de concentration (15, 25, 45 ou 60 minutes), un chat
-potier ou une grenouille boulangère fabrique une pièce unique ; une fois la
-séance terminée, cette pièce rejoint votre collection.
+Pendant une séance de concentration (15, 25, 45 ou 60 minutes), l'un des
+quatre artisans (le chat potier, la grenouille boulangère, le renard
+horloger, la souris couturière) fabrique une pièce unique, dans l'un des 35
+univers peints ; une fois la séance terminée, cette pièce rejoint votre
+collection.
 
 Sont enregistrés uniquement sur votre appareil, dans une base de données
 locale :
@@ -32,7 +34,9 @@ locale :
   allumé) ;
 - vos séances (l'intitulé d'activité que vous saisissez librement, la durée,
   les dates, le statut) ;
-- les créations de votre collection (les recettes des pièces fabriquées).
+- les créations de votre collection (les recettes des pièces fabriquées) ;
+- vos univers (ceux que vous avez choisis parmi les offerts) et la mention
+  « achat effectué », si vous avez acheté.
 
 Rien de tout cela ne quitte votre appareil. Désinstaller Tiny Hands, ou
 effacer les données de l'application dans les paramètres Android, supprime
@@ -40,17 +44,29 @@ définitivement ces informations.
 
 ## Ce qui quitte votre appareil
 
-Rien. Le fichier d'installation de Tiny Hands ne contient pas la permission
-Internet : l'application n'a techniquement aucun moyen d'envoyer une donnée
-sur un réseau, quel qu'il soit. Il n'y a aucun appel réseau dans son code.
+Rien venant du jeu : il n'a pas de serveur, ne contient aucun outil de suivi
+ni d'analyse, et n'envoie ni vos séances, ni vos pièces, ni vos réglages.
+
+Une seule exception, si vous l'utilisez : l'achat décrit plus bas. Il est
+traité par Google Play, pas par Tiny Hands.
 
 ## Publicité
 
 Aucune publicité.
 
-## Achats intégrés
+## Achat intégré
 
-Aucun achat intégré.
+Tiny Hands est gratuit. Un univers standard (« Diorama miniature ») est à
+tout le monde, et quatre autres univers sont offerts, au choix. Un achat
+unique, sans abonnement, ouvre tous les autres univers.
+
+Cet achat est traité par **Google Play**, selon sa propre politique de
+confidentialité : c'est Google qui reçoit votre paiement et conserve
+l'historique de vos achats. Tiny Hands ne voit ni votre moyen de paiement ni
+votre identité ; il apprend seulement que l'achat a eu lieu, et le note sur
+votre appareil. La connexion Internet ne sert qu'à cela : acheter, ou
+restaurer votre achat (par exemple sur un nouveau téléphone). Le reste du
+temps, le jeu fonctionne sans connexion.
 
 ## Les autorisations, et pourquoi
 
@@ -63,10 +79,13 @@ Aucun achat intégré.
   séance si votre téléphone redémarre pendant que la séance est en cours.
   Sans cela, cette notification disparaîtrait au redémarrage.
 - **Vibration** — le retour tactile des notifications.
+- **Internet** et **Facturation Google Play** (`BILLING`) — ces deux
+  autorisations sont apportées par la bibliothèque de facturation de Google
+  Play, utilisée pour l'achat unique. Le jeu lui-même ne s'en sert pas pour
+  envoyer vos données.
 - **État du réseau** — cette autorisation est apportée automatiquement par
-  une bibliothèque technique utilisée dans l'application ; elle est inutile
-  sans l'autorisation Internet, que l'application ne demande pas. Tiny Hands
-  ne consulte pas l'état de votre connexion.
+  une bibliothèque technique utilisée dans l'application. Tiny Hands ne
+  consulte pas l'état de votre connexion.
 - **Garder l'écran allumé** — uniquement si vous activez l'option « Garder
   l'écran allumé » dans les réglages, et uniquement pendant qu'une séance est
   affichée au premier plan.
@@ -78,11 +97,14 @@ publicitaire.
 ## Ce que l'application ne fait pas
 
 Il n'y a **aucun compte** à créer. Il n'y a **aucune publicité**, **aucun
-achat intégré**, **aucun outil d'analyse ou de mesure d'audience**, et
-**aucun outil de rapport de plantage**. Rien n'est vendu, loué, partagé ou
-transmis à qui que ce soit — non pas par engagement, mais parce qu'il n'existe
-techniquement aucun moyen de le faire : l'application ne peut pas se
-connecter à Internet.
+abonnement**, **aucun outil d'analyse ou de mesure d'audience**, et
+**aucun outil de rapport de plantage**. Rien n'est vendu, loué ni partagé :
+le jeu n'a aucun serveur où envoyer quoi que ce soit.
+
+Le jeu affiche l'adresse du développeur et un lien vers sa
+fiche sur le magasin, pour écrire ou donner un avis. Les ouvrir lance votre
+application de messagerie ou Google Play ; Tiny Hands ne collecte aucune
+donnée par là.
 
 ## Vos sauvegardes
 
@@ -142,6 +164,8 @@ les avoir. Pour toute question, vous pouvez néanmoins nous écrire.
 
 Si cette politique change, la date en haut de page est mise à jour. Comme
 l'application ne peut pas vous joindre, c'est ici qu'il faut regarder.
+Dernière modification : l'achat unique et les autorisations Internet et
+Facturation (28 novembre 2026).
 
 ## Contact
 
