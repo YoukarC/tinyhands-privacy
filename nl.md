@@ -23,7 +23,7 @@ het herstellen ervan, allebei via Google Play.
 
 Tijdens een concentratiesessie (15, 25, 45 of 60 minuten) maakt een van de
 vier ambachtslieden (de pottenbakkerskat, de bakkerskikker, de
-uurwerkmakervos, de naaistermuis) een uniek stuk, in een van de 35
+uurwerkmakervos, de naaistermuis) een uniek stuk, in een van de 37
 geschilderde werelden; zodra de sessie afgelopen is, komt dat stuk in uw
 verzameling terecht.
 
