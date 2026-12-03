@@ -22,7 +22,7 @@ for restoring it, both handled by Google Play.
 
 During a focus session (15, 25, 45, or 60 minutes), one of four artisans
 (the potter cat, the baker frog, the clockmaker fox, the seamstress mouse)
-crafts a unique piece, in one of 35 painted worlds; once the session ends,
+crafts a unique piece, in one of 37 painted worlds; once the session ends,
 that piece joins your collection.
 
 Only the following is saved, locally, in a database on your device:
