@@ -23,7 +23,7 @@ et à sa restauration, qui passent par Google Play.
 
 Pendant une séance de concentration (15, 25, 45 ou 60 minutes), l'un des
 quatre artisans (le chat potier, la grenouille boulangère, le renard
-horloger, la souris couturière) fabrique une pièce unique, dans l'un des 35
+horloger, la souris couturière) fabrique une pièce unique, dans l'un des 37
 univers peints ; une fois la séance terminée, cette pièce rejoint votre
 collection.
 
