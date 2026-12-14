@@ -6,7 +6,7 @@ title: Politique de confidentialité - Tiny Hands
 
 # Politique de confidentialité de Tiny Hands
 
-**Date d'effet : 28 novembre 2026**
+**Date d'effet : 14 décembre 2026**
 **Éditeur : Youkar**, développeur indépendant. Contact : YoukarC@hotmail.com
 
 > Ce texte décrit fidèlement ce que fait l'application. Ce n'est pas un avis
@@ -36,11 +36,15 @@ locale :
   les dates, le statut) ;
 - les créations de votre collection (les recettes des pièces fabriquées) ;
 - vos univers (ceux que vous avez choisis parmi les offerts) et la mention
-  « achat effectué », si vous avez acheté.
+  « achat effectué », si vous avez acheté ;
+- le livre de La Sieste, « Ceux qui viennent » : chaque bête venue se poser
+  sur le dormeur, avec la date de sa première venue. La Sieste est un module
+  offert (aucun achat) ; ce livre n'est pas inclus dans l'export de
+  sauvegarde.
 
 Rien de tout cela ne quitte votre appareil. Désinstaller Tiny Hands, ou
 effacer les données de l'application dans les paramètres Android, supprime
-définitivement ces informations.
+définitivement ces informations, livre de La Sieste compris.
 
 ## Ce qui quitte votre appareil
 
@@ -72,7 +76,8 @@ temps, le jeu fonctionne sans connexion.
 
 - **Notifications** — afficher une notification pendant qu'une séance est en
   cours en arrière-plan, et une notification quand une séance se termine.
-  Cette autorisation est demandée une seule fois, au premier lancement d'une
+  Pendant La Sieste, une notification discrète (« Chut. Il dort. ») s'affiche
+  aussi. Cette autorisation est demandée une seule fois, au premier lancement d'une
   séance ; si vous la refusez, l'application continue de fonctionner
   normalement, seules ces notifications n'apparaissent pas.
 - **Démarrage de l'appareil** — reprogrammer la notification de fin de
@@ -89,6 +94,11 @@ temps, le jeu fonctionne sans connexion.
 - **Garder l'écran allumé** — uniquement si vous activez l'option « Garder
   l'écran allumé » dans les réglages, et uniquement pendant qu'une séance est
   affichée au premier plan.
+- **Capteur de mouvement (accéléromètre)** — pendant La Sieste, pour savoir
+  si le téléphone est posé écran contre la table. Aucune autorisation Android
+  n'est à accorder. Les mesures ne sont ni enregistrées ni envoyées, et le
+  capteur n'est lu que pendant que l'écran de La Sieste est affiché. Tiny
+  Hands n'utilise pas le capteur de proximité.
 
 Tiny Hands ne demande **aucun accès** à votre position, vos contacts, votre
 appareil photo, votre micro, votre photothèque, ni aucun identifiant
@@ -130,6 +140,8 @@ Vous pouvez effacer vos données à tout moment, de trois façons :
 - en désinstallant l'application ;
 - en effaçant les données de l'application dans les paramètres Android.
 
+Dans les trois cas, le livre de La Sieste est effacé avec le reste.
+
 Si vous avez activé la sauvegarde automatique de votre appareil Android
 (un service de Google, propre à votre téléphone), les données de Tiny Hands
 peuvent être incluses dans la sauvegarde de votre compte Google, selon les
@@ -164,8 +176,8 @@ les avoir. Pour toute question, vous pouvez néanmoins nous écrire.
 
 Si cette politique change, la date en haut de page est mise à jour. Comme
 l'application ne peut pas vous joindre, c'est ici qu'il faut regarder.
-Dernière modification : l'achat unique et les autorisations Internet et
-Facturation (28 novembre 2026).
+Dernière modification : La Sieste, avec son capteur de mouvement, son livre
+et sa notification (14 décembre 2026).
 
 ## Contact
 
