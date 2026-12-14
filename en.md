@@ -6,7 +6,7 @@ title: Privacy Policy - Tiny Hands
 
 # Privacy Policy for Tiny Hands
 
-**Effective date: November 28, 2026**
+**Effective date: December 14, 2026**
 **Publisher: Youkar**, independent developer. Contact: YoukarC@hotmail.com
 
 > This text accurately describes what the app does. It is not legal advice.
@@ -33,10 +33,15 @@ Only the following is saved, locally, in a database on your device:
   status);
 - the pieces in your collection (the recipes of the crafted items);
 - your worlds (the ones you picked among the free ones) and a "purchase
-  made" note, if you bought.
+  made" note, if you bought;
+- the book of The Nap, "Those who come": each creature that came to settle
+  on the sleeper, with the date of its first visit. The Nap is a free
+  add-on (no purchase needed); this book is not included in the backup
+  export.
 
 None of this ever leaves your device. Uninstalling Tiny Hands, or clearing
-the app's data in Android settings, permanently deletes this information.
+the app's data in Android settings, permanently deletes this information,
+The Nap's book included.
 
 ## What leaves your device
 
@@ -67,7 +72,8 @@ example). The rest of the time, the game works offline.
 ## Permissions, and why
 
 - **Notifications** — to show a notification while a session is running in
-  the background, and a notification when a session ends. This permission is
+  the background, and a notification when a session ends. During The Nap, a discreet notification ("Shh. He’s
+  asleep.") is shown too. This permission is
   requested once, the first time you start a session; if you decline, the
   app keeps working normally, only these notifications won't appear.
 - **Boot completed** — to reschedule the end-of-session notification if your
@@ -81,6 +87,11 @@ example). The rest of the time, the game works offline.
   library used in the app. Tiny Hands never reads your network status.
 - **Keep screen on** — only if you enable the "Keep screen on" option in
   settings, and only while a session is shown in the foreground.
+- **Motion sensor (accelerometer)** — during The Nap, to tell whether the
+  phone is lying screen down on the table. No Android permission has to be
+  granted. The readings are neither saved nor sent, and the sensor is read
+  only while The Nap's screen is displayed. Tiny Hands does not use the
+  proximity sensor.
 
 Tiny Hands does not request access to your location, contacts, camera,
 microphone, photo library, or any advertising identifier.
@@ -118,6 +129,8 @@ You can delete your data at any time, in three ways:
 - by uninstalling the app;
 - by clearing the app's data in Android settings.
 
+In all three cases, The Nap's book is erased along with everything else.
+
 If you have enabled automatic Android device backup (a Google service, tied
 to your phone), Tiny Hands' data may be included in your Google account
 backup, depending on your device settings. This is not something the app
@@ -149,7 +162,7 @@ welcome to write to us with any question.
 
 If this policy changes, the date at the top of the page will be updated.
 Since the app cannot reach you, this is the place to check. Latest change:
-the one-time purchase and the Internet and Billing permissions (November 28,
+The Nap, with its motion sensor, its book and its notification (December 14,
 2026).
 
 ## Contact
