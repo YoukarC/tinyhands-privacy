@@ -6,7 +6,7 @@ title: Privacybeleid - Tiny Hands
 
 # Privacybeleid van Tiny Hands
 
-**Ingangsdatum: 28 november 2026**
+**Ingangsdatum: 14 december 2026**
 **Uitgever: Youkar**, zelfstandig ontwikkelaar. Contact: YoukarC@hotmail.com
 
 > Deze tekst beschrijft naar waarheid wat de app doet. Dit is geen juridisch
@@ -34,11 +34,15 @@ Alleen het volgende wordt lokaal opgeslagen, in een databank op uw toestel:
 - uw sessies (de vrij ingevoerde naam van de activiteit, duur, data, status);
 - de creaties in uw verzameling (de recepten van de gemaakte stukken);
 - uw werelden (die u koos onder de gratis) en de vermelding "aankoop
-  gedaan", als u iets kocht.
+  gedaan", als u iets kocht;
+- het boek van De siësta, "Wie er langskomt": elk dier dat zich op de slaper
+  kwam neerzetten, met de datum van zijn eerste bezoek. De siësta is een
+  gratis extra (zonder aankoop); dit boek zit niet in de export van de
+  back-up.
 
 Niets hiervan verlaat ooit uw toestel. Tiny Hands verwijderen, of de
 gegevens van de app wissen in de Android-instellingen, verwijdert deze
-informatie definitief.
+informatie definitief, inclusief het boek van De siësta.
 
 ## Wat uw toestel verlaat
 
@@ -69,7 +73,8 @@ nieuwe telefoon). De rest van de tijd werkt het spel zonder verbinding.
 ## Machtigingen, en waarom
 
 - **Meldingen** — om een melding te tonen terwijl een sessie op de
-  achtergrond loopt, en een melding wanneer een sessie eindigt. Deze
+  achtergrond loopt, en een melding wanneer een sessie eindigt. Tijdens
+  De siësta verschijnt ook een discrete melding ("Sst. Hij slaapt."). Deze
   machtiging wordt één keer gevraagd, bij de eerste start van een sessie;
   als u weigert, blijft de app gewoon werken, alleen deze meldingen
   verschijnen dan niet.
@@ -87,6 +92,11 @@ nieuwe telefoon). De rest van de tijd werkt het spel zonder verbinding.
 - **Scherm aan houden** — alleen als u de optie "Scherm aan houden"
   inschakelt in de instellingen, en alleen terwijl een sessie op de
   voorgrond wordt getoond.
+- **Bewegingssensor (versnellingsmeter)** — tijdens De siësta, om te weten of
+  de telefoon met het scherm naar beneden op tafel ligt. Er hoeft geen
+  Android-machtiging te worden verleend. De metingen worden niet opgeslagen
+  en niet verstuurd, en de sensor wordt alleen uitgelezen terwijl het scherm
+  van De siësta wordt getoond. Tiny Hands gebruikt de nabijheidssensor niet.
 
 Tiny Hands vraagt **geen toegang** tot uw locatie, contacten, camera,
 microfoon, fotobibliotheek, of enige reclame-identificatie.
@@ -125,6 +135,9 @@ U kunt uw gegevens op elk moment verwijderen, op drie manieren:
 - door de app te verwijderen;
 - door de gegevens van de app te wissen in de Android-instellingen.
 
+In alle drie de gevallen wordt het boek van De siësta samen met de rest
+gewist.
+
 Als u de automatische back-up van uw Android-toestel hebt ingeschakeld (een
 dienst van Google, gekoppeld aan uw telefoon), kunnen de gegevens van Tiny
 Hands worden opgenomen in de back-up van uw Google-account, afhankelijk van
@@ -159,8 +172,8 @@ niet. U kunt ons uiteraard nog steeds een vraag stellen per e-mail.
 
 Als dit beleid verandert, wordt de datum bovenaan de pagina bijgewerkt.
 Omdat de app u niet kan bereiken, is dit de plek om te controleren. Laatste
-wijziging: de eenmalige aankoop en de machtigingen Internet en Facturering
-(28 november 2026).
+wijziging: De siësta, met haar bewegingssensor, haar boek en haar melding
+(14 december 2026).
 
 ## Contact
 
